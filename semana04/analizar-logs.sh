@@ -23,3 +23,10 @@ echo "=== Lineas con error 500 ==="
 grep " 500 " "$LOG" || echo "( ninguna )"
 
 
+echo ""
+echo "=== Hora pico ( hora con mas peticiones ) ==="
+# Primer cut separa tras '['; segundo cut extrae la hora tras ':'; luego sort, uniq -c, sort -nr y head -n 1 eligen la hora pico
+cut -d'[' -f2 "$LOG" | cut -d':' -f2 | sort | uniq -c | sort -nr | head -n 1
+
+echo ""
+echo "Analisis completado."
