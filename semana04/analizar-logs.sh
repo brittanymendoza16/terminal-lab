@@ -16,3 +16,10 @@ echo ""
 echo "=== Conteo por codigo de estado ==="
 # awk toma el codigo de estado (campo 9); sort agrupa; uniq -c cuenta; sort -n ordena de menor a mayor
 awk '{print $9}' "$LOG" | sort | uniq -c | sort -n
+
+echo ""
+echo "=== Lineas con error 500 ==="
+# grep con espacios alrededor de " 500 " evita falsos positivos; || imprime "( ninguna )" si no hay coincidencias
+grep " 500 " "$LOG" || echo "( ninguna )"
+
+
