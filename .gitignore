@@ -1,0 +1,19 @@
+# Termporales del editor
+*~
+*.swp
+*.tmp
+*.bak
+
+# Salidas generadas por los scripts
+salida/
+organized/
+respaldos/
+
+# No excluir *.log: los .log de entradas de los capstones SI se versionan.
+
+# Archivos comprimidos generados
+respaldo-*.tar.gz
+
+# Credenciales
+.env
+
