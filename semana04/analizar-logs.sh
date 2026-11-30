@@ -11,3 +11,8 @@ LOG="acceso.log"
 echo "=== Top 5 IP con mas peticiones ==="
 # awk imprime la IP (campo 1); sort agrupa iguales; uniq -c cuenta; sort -nr ordena de mayor a menor; head -n 5 toma el top 5
 awk '{print $1}' "$LOG" | sort | uniq -c | sort -nr | head -n 5
+
+echo ""
+echo "=== Conteo por codigo de estado ==="
+# awk toma el codigo de estado (campo 9); sort agrupa; uniq -c cuenta; sort -n ordena de menor a mayor
+awk '{print $9}' "$LOG" | sort | uniq -c | sort -n
