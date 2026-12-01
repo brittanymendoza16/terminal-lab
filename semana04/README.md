@@ -23,3 +23,4 @@ chmod +x analizar-logs.sh
 - Uso de ‘|| ‘ para dar una alternativa cuando ‘grep ‘ no encuentra nada .
 ## Que quedo pendiente
 Extension opcional : agregar el conteo por recurso con ‘ awk ’{ print $7 } ’ ‘.
+
