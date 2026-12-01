@@ -26,3 +26,4 @@ respaldar-trabajo 7          # ya instalado en ~/bin
 - Instalacion de un comando propio en ~/ bin y modificacion del PATH .
 ## Que quedo pendiente
 Extension opcional : borrar automaticamente los respaldos de mas de 30 dias .
+
