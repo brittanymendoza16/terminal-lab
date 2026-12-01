@@ -25,3 +25,4 @@ pwsh - Command " Get - Help ./ explorar - sistema . ps1 "
 
 Extension opcional : aceptar la lista de directorios como parametro del script ,
 en lugar de tenerla fija en el codigo .
+
