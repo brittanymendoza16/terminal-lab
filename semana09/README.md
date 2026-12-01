@@ -27,3 +27,4 @@ chmod +x monitor - procesos . sh
 Extension opcional : capturar la interrupcion del propio script con
 ‘ trap ’ kill $PID 2 >/ dev / null ’ EXIT ‘ para no dejar el ‘ sleep ‘ huerfano si se
 interrumpe con Ctrl +C.
+
