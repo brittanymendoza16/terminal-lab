@@ -34,3 +34,4 @@ chmod +x validador . sh probar . sh
 ## Que quedo pendiente
 Extension opcional : aceptar varias rutas en una sola llamada y devolver el peor
 codigo encontrado .
+
