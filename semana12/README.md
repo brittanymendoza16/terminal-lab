@@ -26,3 +26,4 @@ pwsh ./ consultas . ps1 - Csv otro - archivo . csv
 ## Que quedo pendiente
 Extension opcional : exportar el resumen por categoria a un CSV nuevo con
 ‘ Export - Csv ‘.
+
