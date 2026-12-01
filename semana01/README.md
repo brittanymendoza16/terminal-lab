@@ -12,3 +12,10 @@ Crea el repositorio terminal-lab, su estructura de 16 semanas y lo publica en Gi
 cd semana01
 chmod +x hola.sh
 ./hola.sh
+
+## Que se aprendio
+- Los tres estados de Git y el ciclo add / commit / push .
+- Como publicar un repositorio local en GitHub con ‘ git remote add ‘ y ‘ git push ‘.
+- Escritura y ejecucion de un script con shebang y permiso de ejecucion .
+## Que quedo pendiente
+Nada . Es el capstone de configuracion .
