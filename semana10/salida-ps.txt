@@ -1,0 +1,132 @@
+Exploracion del sistema - PowerShell
+
+=== /etc ===
+/etc guarda la configuracion del sistema en texto plano.
+
+Name              Length LastWriteTime
+----              ------ -------------
+alternatives             10/13/2026 01:32:39
+apparmor                 01/06/2025 16:15:15
+apparmor.d               11/22/2026 19:07:17
+apport                   10/13/2026 00:48:54
+apt                      01/06/2025 16:15:39
+bash_completion.d        11/22/2026 19:06:59
+binfmt.d                 04/19/2024 10:24:36
+byobu                    01/06/2025 16:15:20
+ca-certificates          01/06/2025 16:14:04
+cloud                    10/13/2026 00:49:42
+
+
+--------------------------------------------------
+
+=== /var ===
+/var guarda datos que cambian: registros, colas y caches.
+
+Name    Length LastWriteTime
+----    ------ -------------
+backups        12/01/2026 00:00:06
+cache          05/04/2026 12:20:09
+crash          01/06/2025 16:15:35
+lib            01/06/2025 16:15:39
+local          04/22/2024 09:08:03
+lock           01/06/2025 16:13:51
+log            11/30/2026 19:37:45
+mail           01/06/2025 16:13:51
+opt            01/06/2025 16:13:51
+run            01/06/2025 16:13:51
+
+
+--------------------------------------------------
+
+=== /home ===
+/home contiene un subdirectorio por usuario.
+
+Name     Length LastWriteTime
+----     ------ -------------
+alicia          11/30/2026 23:39:31
+bmendoza        09/19/2026 15:17:24
+
+
+--------------------------------------------------
+
+=== /bin ===
+/bin contiene los programas esenciales del sistema.
+
+Name               Length LastWriteTime
+----               ------ -------------
+X11                       04/08/2024 12:23:20
+[                  55744  08/25/2026 11:09:03
+aa-enabled         18744  07/18/2024 14:28:46
+aa-exec            18744  07/18/2024 14:28:46
+aa-features-abi    18736  07/18/2024 14:28:46
+add-apt-repository 16422  08/15/2024 04:26:12
+addpart            14720  08/19/2026 12:47:51
+addr2line          26     11/24/2026 19:03:46
+apport-bug         2322   04/18/2024 08:31:35
+apport-cli         13625  07/08/2025 10:50:50
+
+
+--------------------------------------------------
+
+=== /tmp ===
+/tmp contiene archivos temporales que se borran al reiniciar.
+
+Name                                                                              Lengt
+                                                                                  h
+----                                                                              -----
+snap-private-tmp                                                                       
+systemd-private-36189d2f3bb44eb3bd8c165f1fda4e71-systemd-logind.service-fpU2kO         
+systemd-private-36189d2f3bb44eb3bd8c165f1fda4e71-systemd-resolved.service-glanR2       
+systemd-private-36189d2f3bb44eb3bd8c165f1fda4e71-systemd-timesyncd.service-pXEftB      
+systemd-private-36189d2f3bb44eb3bd8c165f1fda4e71-wsl-pro.service-tXMgYX                
+clr-debug-pipe-4336-1339011-in                                                    0    
+clr-debug-pipe-4336-1339011-out                                                   0    
+CoreFxPipe_PSHost.DD814888.4336.None.pwsh                                         0    
+dotnet-diagnostic-4336-1339011-socket                                             0    
+
+
+--------------------------------------------------
+
+=== /proc ===
+/proc es virtual: el kernel genera su contenido al leerlo.
+
+Name Length LastWriteTime
+---- ------ -------------
+1           11/30/2026 19:37:39
+1016        11/30/2026 22:06:53
+1018        11/30/2026 22:06:53
+1020        11/30/2026 20:11:00
+103         11/30/2026 19:37:40
+1331        11/30/2026 22:06:53
+1333        11/30/2026 22:06:53
+1338        11/30/2026 20:36:39
+155         11/30/2026 19:37:40
+156         11/30/2026 19:37:40
+
+
+--------------------------------------------------
+
+=== Descubrimiento ===
+Cmdlets con el sustantivo Item:
+[31;1mGet-Command: [0m/home/alicia/terminal-lab/semana10/explorar-sistema.ps1:47
+[36;1mLine |[0m
+[36;1m[36;1m  47 | [0m [36;1mGet-Command -Noun Item -CommandType Cmdlet[0m |
+[36;1m     | [31;1m ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[36;1m[31;1m[31;1m[36;1m     | [31;1mParameter set cannot be resolved using the specified named parameters. One or[0m
+[36;1m[31;1m[31;1m[36;1m[31;1m[36;1m     | [31;1mmore parameters issued cannot be used together or an insufficient number of[0m
+[36;1m[31;1m[31;1m[36;1m[31;1m[36;1m[31;1m[36;1m     | [31;1mparameters were provided.[0m
+[36;1m[31;1m[31;1m[36;1m[31;1m[36;1m[31;1m[36;1m[31;1m[0m
+Sintesis de la ayuda de Get-ChildItem:
+
+Name     : Get-ChildItem
+Synopsis : 
+           Get-ChildItem [[-Path] <string[]>] [[-Filter] <string>] [-Include <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint>] [-Force] [-Name] [-Attributes <FlagsExpression[FileAttributes]>] [-FollowSymlink] [-Directory] [-File] [-Hidden] [-ReadOnly] [-System] [<CommonParameters>]
+           
+           Get-ChildItem [[-Filter] <string>] -LiteralPath <string[]> [-Include <string[]>] [-Exclude <string[]>] [-Recurse] [-Depth <uint>] [-Force] [-Name] [-Attributes <FlagsExpression[FileAttributes]>] [-FollowSymlink] [-Directory] [-File] [-Hidden] [-ReadOnly] [-System] [<CommonParameters>]
+           
+
+
+Cantidad de elementos en /etc:
+167
+
+Exploracion completada.
