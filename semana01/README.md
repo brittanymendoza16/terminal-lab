@@ -19,3 +19,4 @@ chmod +x hola.sh
 - Escritura y ejecucion de un script con shebang y permiso de ejecucion .
 ## Que quedo pendiente
 Nada . Es el capstone de configuracion .
+
