@@ -24,3 +24,4 @@ chmod +x organizar-archivos.sh
 ## Que quedo pendiente
 Extension opcional : guardar el resumen en un archivo con ‘>‘ ademas de mostrarlo
 en pantalla .
+
