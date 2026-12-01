@@ -1,6 +1,6 @@
 #!/bin/bash
 # info-sistema.sh - Reporte del sistema con opciones -u, -d y -h
-# Autor: Nombre Apellido
+# Autor: Brittany Alicia Mendoza Soria
 # Fecha: 2026-11-30
 # Uso: ./info-sistema.sh [-u] [-d] [-h]
 # Codigos de salida: 0 exito, 2 uso incorrecto

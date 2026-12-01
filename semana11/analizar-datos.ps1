@@ -4,7 +4,7 @@
 .DESCRIPTION
   Convierte cada linea de acceso.log en un objeto con propiedades y responde
   cuatro preguntas agrupando y filtrando esos objetos.
-  Autor: Nombre Apellido
+  Autor: Brittany Alicia Mendoza Soria
   Fecha: 2026-12-01
   Uso: pwsh ./analizar-datos.ps1 [-Log <ruta>]
 #>

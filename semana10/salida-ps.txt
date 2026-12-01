@@ -43,7 +43,7 @@ run            01/06/2025 16:13:51
 
 Name     Length LastWriteTime
 ----     ------ -------------
-alicia          11/30/2026 23:39:31
+alicia          12/01/2026 00:04:17
 bmendoza        09/19/2026 15:17:24
 
 
@@ -78,11 +78,10 @@ snap-private-tmp
 systemd-private-36189d2f3bb44eb3bd8c165f1fda4e71-systemd-logind.service-fpU2kO         
 systemd-private-36189d2f3bb44eb3bd8c165f1fda4e71-systemd-resolved.service-glanR2       
 systemd-private-36189d2f3bb44eb3bd8c165f1fda4e71-systemd-timesyncd.service-pXEftB      
-systemd-private-36189d2f3bb44eb3bd8c165f1fda4e71-wsl-pro.service-tXMgYX                
-clr-debug-pipe-4336-1339011-in                                                    0    
-clr-debug-pipe-4336-1339011-out                                                   0    
-CoreFxPipe_PSHost.DD814888.4336.None.pwsh                                         0    
-dotnet-diagnostic-4336-1339011-socket                                             0    
+clr-debug-pipe-4448-1373775-in                                                    0    
+clr-debug-pipe-4448-1373775-out                                                   0    
+CoreFxPipe_PSHost.DD814957.4448.None.pwsh                                         0    
+dotnet-diagnostic-4448-1373775-socket                                             0    
 
 
 --------------------------------------------------

@@ -9,13 +9,13 @@ SEP="-----------------------------------------------"
 
 echo "=== / etc === "
 echo "/ etc guarda archivos de configuracion del sistema en texto plano ."
-ls -l / etc | head -n 20
+ls -l /etc | head -n 20
 echo " $SEP "
 echo ""
 
 echo "=== / var === "
 echo "/ var guarda datos que cambian : registros , colas y caches ."
-ls -lh / var | head -n 20
+ls -lh /var | head -n 20
 echo " $SEP "
 echo ""
 

@@ -1,6 +1,6 @@
 #!/bin/bash
 # gestor-tareas.sh - Menu principal del gestor de tareas
-# Autor: Nombre Apellido
+# Autor: Brittany Alicia Mendoza Soria
 # Fecha: 2026-11-30
 # Uso: ./gestor-tareas.sh
 # Descripcion: gestiona tareas guardadas en datos/tareas.csv

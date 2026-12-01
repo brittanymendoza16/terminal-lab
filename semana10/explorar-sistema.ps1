@@ -4,7 +4,7 @@
 .DESCRIPTION
   Recorre seis directorios de la jerarquia del sistema y muestra, para cada uno,
   su funcion y un listado de su contenido.
-  Autor: Nombre Apellido
+  Autor: Brittany Alicia Mendoza Soria
   Fecha: 2026-11-30
   Uso: pwsh ./explorar-sistema.ps1
 #>

@@ -1,6 +1,6 @@
 #!/bin/bash
 # analizar-logs.sh - Procesa acceso.log y genera un reporte de 4 secciones
-# Autor: Nombre Apellido
+# Autor: Brittany Alicia Mendoza Soria
 # Fecha: 2026-02-15
 # Uso: ./analizar-logs.sh
 # Descripcion: lee acceso.log (en esta misma carpeta) y resume IPs, estados,
