@@ -25,3 +25,4 @@ pwsh ./ analizar - datos . ps1 - Log otro - registro . log
 ## Que quedo pendiente
 Extension opcional : exportar los objetos a CSV con ‘ Export - Csv ‘ y volver a
 leerlos con ‘ Import - Csv ‘.
+
