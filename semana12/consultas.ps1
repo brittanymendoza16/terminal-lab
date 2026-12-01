@@ -5,7 +5,7 @@
   Filtra, proyecta, agrupa y agrega usando Where-Object, Select-Object,
   Sort-Object, Group-Object y Measure-Object.
   Autor: Brittany Alicia Mendoza Soria
-  Fecha: 2026-12-01
+  Fecha: 2026-11-30
   Uso: pwsh ./consultas.ps1 [-Csv <ruta>]
 #>
 

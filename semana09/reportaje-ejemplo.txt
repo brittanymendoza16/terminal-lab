@@ -1,0 +1,36 @@
+=== Monitor de procesos ===
+Usuario: alicia
+Fecha: Mon Nov 30 22:32:53 -04 2026
+
+=== Procesos del usuario ordenados por %CPU ===
+    PID STAT %CPU %MEM COMMAND
+   2579 R+    233  0.1 ps
+   2577 S+   28.5  0.1 bash
+   2206 Ss    0.0  0.1 bash
+   1637 Ss+   0.0  0.1 bash
+    313 Ss+   0.0  0.1 bash
+   1338 Ss+   0.0  0.1 bash
+   1020 Ss+   0.0  0.1 bash
+    363 Ss    0.0  0.2 systemd
+    311 Ss+   0.0  0.1 bash
+    384 S+    0.0  0.1 bash
+    365 S     0.0  0.0 (sd-pam)
+   2580 S+    0.0  0.0 head
+
+=== Proceso de mayor consumo ===
+   2581 ps               150
+
+=== Conteo por estado ===
+      2 R
+     13 S
+
+=== Proceso de prueba ===
+Proceso de prueba lanzado con PID=2589
+    PID STAT CMD
+   2589 S+   sleep 60
+[1]+  2589 Running                 sleep 60 &
+
+=== Terminacion en dos etapas ===
+Termino correctamente con SIGTERM
+
+Monitoreo completado.
