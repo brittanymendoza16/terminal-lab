@@ -30,3 +30,4 @@ chmod +x info-sistema.sh
 ## Que quedo pendiente
 Extension opcional : aceptar varias opciones en la misma llamada , por ejemplo
 ‘./ info - sistema . sh -u -d ‘.
+
