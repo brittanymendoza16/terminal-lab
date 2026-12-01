@@ -23,3 +23,4 @@ chmod +x explorar - sistema . sh
 Extension opcional : listar los cinco elementos mas grandes de cada directorio
 con ‘ls -S | head -n 5 ‘.
 
+
