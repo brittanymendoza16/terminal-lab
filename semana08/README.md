@@ -29,3 +29,4 @@ printf ’2\ ncomprar cuaderno \ n1 \ n5 \n ’ | ./ gestor - tareas . sh
 ## Que quedo pendiente
 Extension opcional : filtrar el listado por estado , mostrando solo las
 pendientes .
+
